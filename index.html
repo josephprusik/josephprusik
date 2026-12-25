@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="Joseph Prusik — Senior Software Engineer & Technical Lead in the Dayton / Lebanon, Ohio area. C++ and C#/.NET, software architecture, and technical leadership for U.S. defense programs." />
+<link rel="icon" href="data:," />
+<title>Joseph Prusik — Senior Software Engineer &amp; Technical Lead</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@500;600;700&display=swap" rel="stylesheet" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Joseph Prusik",
+  "jobTitle": "Senior Software Engineer & Technical Lead",
+  "email": "mailto:joseph.prusik@josephprusik.com",
+  "telephone": "+1-937-315-1305",
+  "url": "https://josephprusik.com",
+  "address": { "@type": "PostalAddress", "addressLocality": "Lebanon", "addressRegion": "OH", "addressCountry": "US" },
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "Syracuse University" },
+  "sameAs": ["https://www.linkedin.com/in/josephprusik"]
+}
+</script>
+<style>
+  :root{
+    --bg:#ffffff;
+    --bg-soft:#eef1f6;
+    --surface:#ffffff;
+    --ink:#0c1425;
+    --ink-2:#2f3e5c;
+    --ink-3:#4a5a78;
+    --line:#c3cede;
+    --line-strong:#8fa0bd;
+    --navy:#0e2242;
+    --navy-deep:#0a1930;
+    --accent:#123f7b;
+    --accent-hover:#0d3266;
+    --gold:#8a6d1f;
+    --gold-bright:#c9a227;
+    --header-bg:#0e2242;
+    --header-ink:#ffffff;
+    --header-ink-2:#d7e1f2;
+    --btn-bg:#ffffff;
+    --btn-ink:#0e2242;
+    --focus:#e8a317;
+    --radius:6px;
+    --max:1100px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0a0f1d;
+      --bg-soft:#10182c;
+      --surface:#0f172b;
+      --ink:#f4f7fc;
+      --ink-2:#d3dcee;
+      --ink-3:#aebbd4;
+      --line:#2c3a58;
+      --line-strong:#4a5d85;
+      --navy:#13294f;
+      --accent:#8ab4f5;
+      --accent-hover:#b3cdf8;
+      --gold:#d9b64a;
+      --gold-bright:#d9b64a;
+      --header-bg:#060c1a;
+      --header-ink:#ffffff;
+      --header-ink-2:#c9d6ee;
+      --btn-bg:#ffffff;
+      --btn-ink:#0a1930;
+      --focus:#f2b824;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    *{transition:none !important; animation:none !important}
+  }
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size:19px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+    padding-bottom:max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+  }
+  a{color:var(--accent); text-underline-offset:3px}
+  a:focus-visible, button:focus-visible{outline:3px solid var(--focus); outline-offset:3px; border-radius:2px}
+  ::selection{background:var(--navy); color:#fff}
+  @media (prefers-color-scheme: dark){ ::selection{background:#f2b824; color:#0a0f1d} }
+
+  .wrap{max-width:var(--max); margin:0 auto; padding:0 28px}
+  @media (max-width:560px){ .wrap{padding:0 20px} body{font-size:18px} }
+
+  /* ---------- Header ---------- */
+  header.site{
+    background:var(--header-bg);
+    color:var(--header-ink);
+    border-bottom:4px solid var(--gold-bright);
+  }
+  .header-inner{padding:64px 0 56px}
+  @media (max-width:560px){ .header-inner{padding:44px 0 40px} }
+  .domain-line{
+    display:flex; flex-wrap:wrap; gap:10px 28px; align-items:baseline; justify-content:space-between;
+    padding-bottom:26px; margin-bottom:38px; border-bottom:1px solid rgba(255,255,255,.28);
+    font-size:16px; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:var(--header-ink-2);
+  }
+  .domain-line .loc{letter-spacing:.04em; text-transform:none; font-weight:500; font-size:17px}
+  h1{
+    font-family:"IBM Plex Serif", Georgia, "Times New Roman", serif;
+    font-size:clamp(2.9rem, 7.5vw, 4.6rem);
+    line-height:1.04; font-weight:700; letter-spacing:-.01em; margin:0 0 16px;
+  }
+  .headline{
+    font-size:clamp(1.35rem, 3.4vw, 1.8rem); font-weight:600; line-height:1.3; margin:0 0 20px; color:#ffffff;
+  }
+  .header-sub{
+    max-width:44em; font-size:1.13rem; line-height:1.6; color:var(--header-ink-2); margin:0 0 36px;
+  }
+  .header-actions{display:flex; flex-wrap:wrap; gap:14px}
+  .btn{
+    display:inline-flex; align-items:center; gap:10px; min-height:52px; padding:12px 24px;
+    border-radius:var(--radius); font-size:17px; font-weight:600; text-decoration:none; cursor:pointer;
+    border:2px solid transparent; transition:background .15s ease, border-color .15s ease, color .15s ease;
+  }
+  .btn svg{width:20px; height:20px; flex:none}
+  .btn-solid{background:var(--btn-bg); color:var(--btn-ink); border-color:var(--btn-bg)}
+  .btn-solid:hover{background:#e6ecf7}
+  .btn-outline{background:transparent; color:#fff; border-color:rgba(255,255,255,.75)}
+  .btn-outline:hover{border-color:#fff; background:rgba(255,255,255,.08)}
+  @media (prefers-color-scheme: dark){
+    .btn-solid:hover{background:#dbe6f7}
+    .btn-outline:hover{background:rgba(255,255,255,.1)}
+  }
+
+  /* ---------- Nav ---------- */
+  nav.toc{
+    position:sticky; top:0; z-index:20; background:var(--bg); border-bottom:2px solid var(--line);
+  }
+  nav.toc .wrap{display:flex; flex-wrap:wrap; gap:4px 8px; padding-top:10px; padding-bottom:10px}
+  nav.toc a{
+    display:inline-flex; align-items:center; min-height:44px; padding:8px 14px; border-radius:var(--radius);
+    color:var(--ink); text-decoration:none; font-weight:600; font-size:17px;
+  }
+  nav.toc a:hover{background:var(--bg-soft); text-decoration:underline; text-underline-offset:4px}
+  nav.toc a[aria-current="true"]{background:var(--navy); color:#fff}
+  @media (prefers-color-scheme: dark){ nav.toc a[aria-current="true"]{background:#f4f7fc; color:#0a0f1d} }
+
+  main{display:block}
+  section{padding:58px 0 8px; scroll-margin-top:84px}
+  section:last-of-type{padding-bottom:64px}
+  .sec-head{display:flex; align-items:baseline; gap:18px; margin-bottom:28px}
+  .sec-num{
+    font-family:"IBM Plex Serif", Georgia, serif; font-weight:700; font-size:1.05rem; color:var(--gold);
+    border:2px solid var(--gold); border-radius:50%; width:42px; height:42px; flex:none;
+    display:inline-flex; align-items:center; justify-content:center; transform:translateY(6px);
+  }
+  h2{
+    font-family:"IBM Plex Serif", Georgia, "Times New Roman", serif;
+    font-size:clamp(1.8rem, 4.5vw, 2.35rem); line-height:1.15; font-weight:700; margin:0;
+  }
+  .sec-head::after{content:""; flex:1; border-top:2px solid var(--line); transform:translateY(-6px)}
+  p{margin:0 0 1.1em}
+  .lead{font-size:1.22rem; line-height:1.6; color:var(--ink)}
+  .body-text{color:var(--ink-2); max-width:46em}
+  strong{color:var(--ink); font-weight:600}
+  @media (prefers-color-scheme: dark){ .body-text strong{color:var(--ink)} }
+
+  /* About facts strip */
+  .facts{
+    display:grid; grid-template-columns:repeat(3, 1fr); gap:0; margin-top:34px;
+    border:2px solid var(--line-strong); border-radius:var(--radius); overflow:hidden; background:var(--surface);
+  }
+  .fact{padding:22px 24px}
+  .fact + .fact{border-left:2px solid var(--line)}
+  .fact dt{font-size:15px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-3); margin:0 0 6px}
+  .fact dd{margin:0; font-size:1.08rem; font-weight:600; line-height:1.4; color:var(--ink)}
+  @media (max-width:760px){
+    .facts{grid-template-columns:1fr}
+    .fact + .fact{border-left:none; border-top:2px solid var(--line)}
+  }
+
+  /* Expertise */
+  .expertise{display:grid; grid-template-columns:1fr 1fr; gap:0 44px; margin:0; padding:0; list-style:none}
+  .expertise li{padding:24px 0 22px; border-top:2px solid var(--line)}
+  .expertise li:nth-child(-n+2){border-top:none; padding-top:6px}
+  .expertise h3{
+    font-family:"IBM Plex Serif", Georgia, serif; font-size:1.32rem; font-weight:600; margin:0 0 8px; line-height:1.3;
+  }
+  .expertise p{margin:0; color:var(--ink-2); font-size:1.02rem}
+  .expertise li.full{grid-column:1 / -1}
+  @media (max-width:700px){
+    .expertise{grid-template-columns:1fr}
+    .expertise li:nth-child(2){border-top:2px solid var(--line); padding-top:24px}
+  }
+
+  /* Experience */
+  .roles{margin:0; padding:0; list-style:none}
+  .role{
+    display:grid; grid-template-columns:250px 1fr; gap:8px 36px; padding:28px 0; border-top:2px solid var(--line);
+  }
+  .role:first-child{border-top:none; padding-top:6px}
+  .role .role-title{
+    font-family:"IBM Plex Serif", Georgia, serif; font-size:1.35rem; font-weight:600; line-height:1.3; margin:0;
+  }
+  .role .role-org{font-weight:600; color:var(--accent); font-size:1rem; margin-top:6px}
+  .role p{margin:0; color:var(--ink-2)}
+  @media (max-width:700px){ .role{grid-template-columns:1fr} }
+
+  /* Education */
+  .edu{
+    display:flex; flex-wrap:wrap; gap:20px 40px; align-items:center; justify-content:space-between;
+    background:var(--bg-soft); border:2px solid var(--line-strong); border-radius:var(--radius); padding:30px 32px;
+  }
+  .edu .degree{
+    font-family:"IBM Plex Serif", Georgia, serif; font-size:1.55rem; font-weight:700; line-height:1.25; margin:0 0 6px;
+  }
+  .edu .school{font-size:1.15rem; font-weight:600; color:var(--ink-2); margin:0}
+  .edu .edu-note{max-width:26em; color:var(--ink-2); margin:0; font-size:1.02rem}
+
+  /* Contact */
+  .contact-box{
+    background:var(--navy); color:#fff; border-radius:var(--radius); padding:38px 36px;
+  }
+  @media (prefers-color-scheme: dark){ .contact-box{background:#101c38; border:2px solid var(--line-strong)} }
+  .contact-box p.intro{font-size:1.18rem; max-width:38em; color:#e3eaf6; margin-bottom:28px}
+  .contact-rows{display:grid; grid-template-columns:1fr 1fr; gap:22px 40px}
+  @media (max-width:700px){ .contact-rows{grid-template-columns:1fr} .contact-box{padding:30px 24px} }
+  .contact-row .label{font-size:15px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:#b9c9e4; margin-bottom:6px}
+  .contact-row a.big{
+    color:#fff; font-size:clamp(1.08rem, 3.6vw, 1.35rem); font-weight:600; text-decoration:underline;
+    text-underline-offset:4px; text-decoration-thickness:2px; word-break:break-all; display:inline-block; padding:6px 0; min-height:44px;
+  }
+  .contact-row a.big:hover{color:#cfe0fa}
+  .contact-row .plain{font-size:1.15rem; font-weight:600; color:#fff}
+  .copy-row{display:flex; flex-wrap:wrap; gap:12px; align-items:center; margin-top:28px}
+  .copy-btn{
+    display:inline-flex; align-items:center; gap:9px; min-height:48px; padding:10px 20px; cursor:pointer;
+    background:transparent; color:#fff; border:2px solid rgba(255,255,255,.8); border-radius:var(--radius);
+    font:inherit; font-size:16px; font-weight:600;
+  }
+  .copy-btn:hover{background:rgba(255,255,255,.1); border-color:#fff}
+  .copy-btn svg{width:18px; height:18px}
+  .copy-status{font-size:16px; font-weight:600; color:#ffd968; min-height:1.4em}
+
+  footer.site{border-top:2px solid var(--line); padding:30px 0 40px; margin-top:8px}
+  footer.site .wrap{display:flex; flex-wrap:wrap; gap:8px 28px; justify-content:space-between; align-items:baseline}
+  footer.site p{margin:0; color:var(--ink-3); font-size:16px}
+  footer.site a{font-weight:600}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap header-inner">
+    <div class="domain-line">
+      <span>josephprusik.com</span>
+      <span class="loc">Dayton / Lebanon, Ohio area</span>
+    </div>
+    <h1>Joseph Prusik</h1>
+    <p class="headline">Senior Software Engineer &amp; Technical Lead</p>
+    <p class="header-sub">Software engineer supporting U.S. defense programs, with deep expertise in C++ and C#/.NET, a record of leading engineering teams, and a founder's perspective on building software that has to work.</p>
+    <div class="header-actions">
+      <a class="btn btn-solid" href="mailto:joseph.prusik@josephprusik.com">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+        Email Joseph
+      </a>
+      <a class="btn btn-outline" href="https://www.linkedin.com/in/josephprusik" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg>
+        LinkedIn Profile
+      </a>
+    </div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Page sections">
+  <div class="wrap">
+    <a href="#about">About</a>
+    <a href="#expertise">Expertise</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <section id="about" aria-labelledby="about-h">
+    <div class="sec-head"><span class="sec-num" aria-hidden="true">1</span><h2 id="about-h">About</h2></div>
+    <p class="lead">I am a senior software engineer supporting U.S. defense programs, based in the Dayton / Lebanon, Ohio area.</p>
+    <div class="body-text">
+      <p>My work centers on <strong>C++ systems development</strong> and <strong>C#/.NET</strong> — building and sustaining software where reliability, performance, and correctness are not optional. Over the course of my career I have moved between hands-on engineering and technical leadership, including serving as a <strong>team lead on a program supporting the Pentagon</strong>.</p>
+      <p>Alongside my engineering work, I am the <strong>founder of Prusik Consulting LLC</strong>, the company behind DispatchDroid. Running a company of my own has sharpened the same skills I bring to large programs: clear architecture, disciplined delivery, and direct communication with the people who depend on the software.</p>
+    </div>
+    <dl class="facts">
+      <div class="fact">
+        <dt>Focus</dt>
+        <dd>Defense &amp; aerospace software</dd>
+      </div>
+      <div class="fact">
+        <dt>Core Stack</dt>
+        <dd>C++ &nbsp;·&nbsp; C# / .NET</dd>
+      </div>
+      <div class="fact">
+        <dt>Based In</dt>
+        <dd>Dayton / Lebanon, Ohio area</dd>
+      </div>
+    </dl>
+  </section>
+
+  <section id="expertise" aria-labelledby="expertise-h">
+    <div class="sec-head"><span class="sec-num" aria-hidden="true">2</span><h2 id="expertise-h">Areas of Expertise</h2></div>
+    <ul class="expertise">
+      <li>
+        <h3>C++ Systems Development</h3>
+        <p>Design and development of performance-critical systems software, with an emphasis on correctness, maintainability, and long service life.</p>
+      </li>
+      <li>
+        <h3>C# / .NET</h3>
+        <p>Application and service development on the .NET platform, from architecture through delivery and sustainment.</p>
+      </li>
+      <li>
+        <h3>Software Architecture</h3>
+        <p>Structuring complex systems so they can be built by a team, tested with confidence, and evolved over years of changing requirements.</p>
+      </li>
+      <li>
+        <h3>Technical Leadership</h3>
+        <p>Leading engineering teams — setting technical direction, mentoring engineers, and keeping delivery aligned with the mission.</p>
+      </li>
+      <li class="full">
+        <h3>Defense &amp; Aerospace Software</h3>
+        <p>Engineering software in support of U.S. defense programs, where disciplined process, documentation, and reliability carry real weight.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section id="experience" aria-labelledby="experience-h">
+    <div class="sec-head"><span class="sec-num" aria-hidden="true">3</span><h2 id="experience-h">Experience Highlights</h2></div>
+    <ul class="roles">
+      <li class="role">
+        <div>
+          <p class="role-title">Senior Software Engineer</p>
+          <p class="role-org">U.S. Defense Programs</p>
+        </div>
+        <p>Senior engineering work in C++ and C#/.NET supporting U.S. defense programs — designing, building, and sustaining mission software to a high standard of reliability and review.</p>
+      </li>
+      <li class="role">
+        <div>
+          <p class="role-title">Engineering Team Lead</p>
+          <p class="role-org">Pentagon Program Support</p>
+        </div>
+        <p>Led an engineering team supporting a Pentagon program — directing technical work, coordinating delivery, and representing the team's engineering to program leadership.</p>
+      </li>
+      <li class="role">
+        <div>
+          <p class="role-title">Founder</p>
+          <p class="role-org">Prusik Consulting LLC — DispatchDroid</p>
+        </div>
+        <p>Founded Prusik Consulting LLC, an Ohio company, and its product DispatchDroid. Responsible for the company's technical direction and product architecture end to end.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section id="education" aria-labelledby="education-h">
+    <div class="sec-head"><span class="sec-num" aria-hidden="true">4</span><h2 id="education-h">Education</h2></div>
+    <div class="edu">
+      <div>
+        <p class="degree">Master of Business Administration</p>
+        <p class="school">Syracuse University</p>
+      </div>
+      <p class="edu-note">Graduate business education complementing a technical career — grounding in strategy, management, and organizational leadership alongside deep engineering practice.</p>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-h">
+    <div class="sec-head"><span class="sec-num" aria-hidden="true">5</span><h2 id="contact-h">Contact</h2></div>
+    <div class="contact-box">
+      <p class="intro">For professional inquiries — engineering leadership, consulting through Prusik Consulting LLC, or speaking with me about my work — reach me by phone or email.</p>
+      <div class="contact-rows">
+        <div class="contact-row">
+          <div class="label">Phone (Google Voice)</div>
+          <a class="big" href="tel:+19373151305">(937) 315-1305</a>
+        </div>
+        <div class="contact-row">
+          <div class="label">Email</div>
+          <a class="big" href="mailto:joseph.prusik@josephprusik.com">joseph.prusik@josephprusik.com</a>
+        </div>
+        <div class="contact-row">
+          <div class="label">LinkedIn</div>
+          <a class="big" href="https://www.linkedin.com/in/josephprusik" target="_blank" rel="noopener">linkedin.com/in/josephprusik</a>
+        </div>
+        <div class="contact-row">
+          <div class="label">Location</div>
+          <span class="plain">Dayton / Lebanon, Ohio area</span>
+        </div>
+        <div class="contact-row">
+          <div class="label">Company</div>
+          <span class="plain">Prusik Consulting LLC</span>
+        </div>
+      </div>
+      <div class="copy-row">
+        <button class="copy-btn" type="button" id="copyEmail">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          Copy email address
+        </button>
+        <span class="copy-status" id="copyStatus" role="status" aria-live="polite"></span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p>© <span id="year">2026</span> Joseph Prusik. All rights reserved.</p>
+    <p><a href="https://josephprusik.com">josephprusik.com</a> · Dayton / Lebanon, Ohio</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var yearEl = document.getElementById('year');
+  if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+
+  var email = 'joseph.prusik@josephprusik.com';
+  var btn = document.getElementById('copyEmail');
+  var status = document.getElementById('copyStatus');
+  if (btn) {
+    btn.addEventListener('click', function(){
+      function done(ok){
+        status.textContent = ok ? 'Copied: ' + email : 'Copy failed — the address is shown above.';
+        if (ok) setTimeout(function(){ status.textContent = ''; }, 4000);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(email).then(function(){ done(true); }, function(){ fallback(); });
+      } else { fallback(); }
+      function fallback(){
+        var ta = document.createElement('textarea');
+        ta.value = email; ta.setAttribute('readonly',''); ta.style.position='absolute'; ta.style.left='-9999px';
+        document.body.appendChild(ta); ta.select();
+        var ok = false;
+        try { ok = document.execCommand('copy'); } catch(e) { ok = false; }
+        document.body.removeChild(ta); done(ok);
+      }
+    });
+  }
+
+  // Highlight the current section in the table of contents.
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  if ('IntersectionObserver' in window) {
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting) {
+          links.forEach(function(a){ a.removeAttribute('aria-current'); });
+          var link = map[en.target.id];
+          if (link) link.setAttribute('aria-current','true');
+        }
+      });
+    }, { rootMargin: '-30% 0px -60% 0px' });
+    ['about','expertise','experience','education','contact'].forEach(function(id){
+      var el = document.getElementById(id);
+      if (el) obs.observe(el);
+    });
+  }
+})();
+</script>
+</body>
+</html>
