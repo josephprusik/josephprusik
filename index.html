@@ -123,19 +123,23 @@
   }
   .header-sub-first{margin-bottom:20px}
   .header-actions{display:flex; flex-wrap:wrap; gap:14px}
+  .header-actions .btn{flex:0 0 264px; width:264px}
+  @media (max-width:600px){ .header-actions .btn{flex:1 1 100%; width:100%} }
   .btn{
-    display:inline-flex; align-items:center; gap:10px; min-height:52px; padding:12px 24px;
+    position:relative;
+    display:inline-flex; align-items:center; justify-content:center; text-align:center; min-height:52px; height:52px; padding:12px 42px; white-space:nowrap;
     border-radius:var(--radius); font-size:17px; font-weight:600; text-decoration:none; cursor:pointer;
     border:2px solid transparent; transition:background .15s ease, border-color .15s ease, color .15s ease;
   }
-  .btn svg{width:20px; height:20px; flex:none}
-  .btn-solid{background:var(--btn-bg); color:var(--btn-ink); border-color:var(--btn-bg)}
-  .btn-solid:hover{background:#e6ecf7}
-  .btn-outline{background:transparent; color:#fff; border-color:rgba(255,255,255,.75)}
-  .btn-outline:hover{border-color:#fff; background:rgba(255,255,255,.08)}
+  .btn svg{
+    position:absolute; left:14px; top:50%; transform:translateY(-50%);
+    width:34px; height:34px; padding:7px; flex:none; pointer-events:none;
+    background:#ffffff; color:var(--btn-ink); border-radius:5px;
+  }
+  .btn-solid,.btn-outline{background:#1a3866; color:#fff; border-color:rgba(255,255,255,.75)}
+  .btn-solid:hover,.btn-outline:hover{background:#22467c; border-color:#fff}
   @media (prefers-color-scheme: dark){
-    .btn-solid:hover{background:#dbe6f7}
-    .btn-outline:hover{background:rgba(255,255,255,.1)}
+    .btn-solid:hover,.btn-outline:hover{background:#2a4f8a}
   }
 
   /* ---------- Nav ---------- */
@@ -263,16 +267,20 @@
       <span class="loc">Dayton / Lebanon, Ohio area</span>
     </div>
     <h1>Joseph Prusik</h1>
-    <p class="headline">Application Developer VI &amp; Technical Lead</p>
+    <p class="headline">Application Developer VI</p>
     <p class="header-sub">Software Engineer supporting U.S. defense programs in a cloud-enabled environment, using cloud tools and developing in the Go language — deploying with AWS and the GitLab tool suite across multi-fabric environments — with an earlier career in C++ and C#/.NET and a record of leading engineering teams.</p>
     <div class="header-actions">
+      <a class="btn btn-outline" href="https://www.linkedin.com/in/josephprusik" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg>
+        LinkedIn Profile
+      </a>
       <a class="btn btn-solid" href="mailto:joseph.prusik@josephprusik.com">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
         Email Joseph
       </a>
-      <a class="btn btn-outline" href="https://www.linkedin.com/in/josephprusik" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg>
-        LinkedIn Profile
+      <a class="btn btn-outline" href="tel:+19373151305">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Call (937) 315-1305
       </a>
     </div>
   </div>
