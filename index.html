@@ -20,7 +20,10 @@
   "telephone": "+1-937-315-1305",
   "url": "https://josephprusik.com",
   "address": { "@type": "PostalAddress", "addressLocality": "Lebanon", "addressRegion": "OH", "addressCountry": "US" },
-  "alumniOf": { "@type": "CollegeOrUniversity", "name": "Syracuse University" },
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "Syracuse University" },
+    { "@type": "CollegeOrUniversity", "name": "Binghamton University" }
+  ],
   "sameAs": ["https://www.linkedin.com/in/josephprusik", "https://prusikconsulting.llc"]
 }
 </script>
@@ -219,10 +222,12 @@
   @media (max-width:700px){ .role{grid-template-columns:1fr} }
 
   /* Education */
+  .edu-list{display:flex; flex-direction:column; gap:20px}
   .edu{
     display:flex; flex-wrap:wrap; gap:20px 40px; align-items:center; justify-content:space-between;
     background:var(--bg-soft); border:2px solid var(--line-strong); border-radius:var(--radius); padding:30px 32px;
   }
+  .edu .degree-abbr{font-size:.78em; font-weight:600; color:var(--gold); letter-spacing:.05em; white-space:nowrap}
   .edu .degree{
     font-family:"IBM Plex Serif", Georgia, serif; font-size:1.55rem; font-weight:700; line-height:1.25; margin:0 0 6px;
   }
@@ -383,13 +388,31 @@
 
   <section id="education" aria-labelledby="education-h">
     <div class="sec-head"><span class="sec-num" aria-hidden="true">4</span><h2 id="education-h">Education</h2></div>
-    <div class="edu">
-      <div>
-        <p class="degree">Master of Business Administration</p>
-        <p class="school">Syracuse University</p>
-        <p class="edu-year">2018</p>
+    <div class="edu-list">
+      <div class="edu">
+        <div>
+          <p class="degree">Master of Business Administration</p>
+          <p class="school">Syracuse University</p>
+          <p class="edu-year">2018</p>
+        </div>
+        <p class="edu-note">Graduate business education complementing a technical career — grounding in strategy, management, and organizational leadership alongside deep engineering practice.</p>
       </div>
-      <p class="edu-note">Graduate business education complementing a technical career — grounding in strategy, management, and organizational leadership alongside deep engineering practice.</p>
+      <div class="edu">
+        <div>
+          <p class="degree">Master of Science in Computer Science <span class="degree-abbr">MSCS</span></p>
+          <p class="school">Binghamton University</p>
+          <p class="edu-year">2000</p>
+        </div>
+        <p class="edu-note">Specialization in Distributed Systems and Parallel Processing — advanced study in computing, systems, and software engineering underlying a career in defense and aerospace software.</p>
+      </div>
+      <div class="edu">
+        <div>
+          <p class="degree">Bachelor of Science in Computer Science <span class="degree-abbr">BSCS</span></p>
+          <p class="school">Binghamton University</p>
+          <p class="edu-year">1996</p>
+        </div>
+        <p class="edu-note">Undergraduate foundation in computer science — programming, algorithms, and systems that launched a hands-on engineering career in C++, C#/.NET, and later Go and cloud engineering.</p>
+      </div>
     </div>
   </section>
 
